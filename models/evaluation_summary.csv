@@ -1,0 +1,2 @@
+Model,Precision@10,Recall@10,NDCG@10,Coverage@10,Baseline_Recall@10
+Matrix Factorization (ALS),0.16295,0.12201599024757488,0.18652551629453387,0.18268063145112326,0.0
